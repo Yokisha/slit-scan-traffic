@@ -1,0 +1,6 @@
+scene,true_vehicles,missed,false_counts,correct_type_share,speeds_measured,mean_speed_error_kmh
+normal,218,0,0,1.0,218,0.87
+dense traffic,743,0,0,1.0,743,0.85
+strong camera noise,218,0,0,1.0,218,0.87
+changing light,218,0,0,1.0,218,0.87
+vehicles close to road colour,218,1,0,0.991,216,0.87
